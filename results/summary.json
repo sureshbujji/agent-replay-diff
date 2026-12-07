@@ -1,0 +1,50 @@
+[
+  {
+    "task_id": "arith-1",
+    "flake_p": 0.0,
+    "runs": 25,
+    "outcome_flake_rate": 0.0,
+    "mean_sequence_distance": 0.0,
+    "mean_first_divergence": null
+  },
+  {
+    "task_id": "arith-2",
+    "flake_p": 0.0,
+    "runs": 25,
+    "outcome_flake_rate": 0.0,
+    "mean_sequence_distance": 0.0,
+    "mean_first_divergence": null
+  },
+  {
+    "task_id": "arith-3",
+    "flake_p": 0.0,
+    "runs": 25,
+    "outcome_flake_rate": 0.0,
+    "mean_sequence_distance": 0.0,
+    "mean_first_divergence": null
+  },
+  {
+    "task_id": "arith-1",
+    "flake_p": 0.4,
+    "runs": 25,
+    "outcome_flake_rate": 0.4,
+    "mean_sequence_distance": 0.208,
+    "mean_first_divergence": 0.7142857142857143
+  },
+  {
+    "task_id": "arith-2",
+    "flake_p": 0.4,
+    "runs": 25,
+    "outcome_flake_rate": 0.0,
+    "mean_sequence_distance": 0.208,
+    "mean_first_divergence": 1.0
+  },
+  {
+    "task_id": "arith-3",
+    "flake_p": 0.4,
+    "runs": 25,
+    "outcome_flake_rate": 0.4,
+    "mean_sequence_distance": 0.208,
+    "mean_first_divergence": 0.7142857142857143
+  }
+]
